@@ -187,7 +187,7 @@ export default defineConfig((/* ctx */) => {
       builder: {
         // https://www.electron.build/configuration/configuration
 
-        appId: 'version-control3',
+        appId: '6704101347-panachai-kantasan',
       },
     },
 
